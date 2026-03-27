@@ -1,0 +1,15 @@
+:root {
+  /* Màu lấy từ Figma (Ví dụ) */
+  --primary-color: #0d47a1; /* Màu xanh nút bấm */
+  --text-color: #1a1a1a;
+  --bg-color: #e4e4e7;
+  --white: #ffffff;
+
+  /* Font */
+  --font-main: "Be Vietnam Pro", sans-serif;
+}
+
+/* Reset cơ bản */
+* {
+  box-sizing: border-box;
+}
